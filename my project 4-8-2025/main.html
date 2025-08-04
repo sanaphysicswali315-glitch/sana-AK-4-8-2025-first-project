@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lumina Living</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ece9e6, #ffffff);
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #2c3e50, #4ca1af);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+      font-style: italic;
+    }
+
+    .section {
+      padding: 60px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      width: 300px;
+      transition: transform 0.3s ease;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+
+    .card .content {
+      padding: 20px;
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.5em;
+      color: #2c3e50;
+    }
+
+    .card p {
+      font-size: 0.95em;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2em;
+      }
+      .section {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Lumina Living</h1>
+    <p>Elegant Furniture & Ambient Media Wall Lamps</p>
+  </header>
+
+  <section class="section">
+    <div class="card">
+      <img src="https://homeinterior.com.pk/wp-content/uploads/2024/07/c68563ab-61ad-44dc-b5a4-3818ebab2601_1.618b2f3b2760d6fd04acafb48f632c27.jpeg" alt="Minimalist Sofa">
+      <div class="content">
+        <h2>Scandinavian Sofa</h2>
+        <p>Soft, spacious, and timeless. This minimalist sofa blends into any modern living room with grace and comfort.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Modern Media Wall">
+      <div class="content">
+        <h2>Media Wall Setup</h2>
+        <p>Wood-textured media wall with floating shelves and warm LED glow. Functional beauty for your entertainment space.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://ik.imagekit.io/achtunglabs/nLighten/wp-content/uploads/2021/12/O1CN01RZUCfK1OJJfemn1NF_21212212357001684-0-cib.jpg" alt="Wall Lamp">
+      <div class="content">
+        <h2>Ambient Wall Lamp</h2>
+        <p>Soft diffused lighting that creates a cozy vibe. Perfect for reading corners, hallways, or bedroom elegance.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Lumina Living. Designed with passion for modern aesthetics.
+  </footer>
+
+</body>
+</html>
